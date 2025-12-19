@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Добавить предмет в инвентарь</title>
+</head>
+<body>
+<h1>Добавить предмет в инвентарь</h1>
+
+<form method="post">
+    <label>Игрок:</label>
+    <select name="player_id" required>
+        {% for player in players %}
+        <option value="{{ player.id }}">{{ player.nickname }}</option>
+        {% endfor %}
+    </select><br>
+
+    <label>Предмет:</label>
+    <select name="item_id" required>
+        {% for item in items %}
+        <option value="{{ item.id }}">{{ item.name }}</option>
+        {% endfor %}
+    </select><br>
+
+    <label>Количество:</label>
+    <input type="number" name="quantity" min="1" required><br>
+
+    <button type="submit">Добавить</button>
+</form>
+</body>
+</html>

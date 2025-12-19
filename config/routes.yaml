@@ -1,0 +1,49 @@
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
+
+app_item_list:
+    path: /admin/item
+    controller: App\Controller\ItemController::index
+
+app_item_new:
+    path: /admin/item/new
+    controller: App\Controller\ItemController::new
+
+app_item_edit:
+    path: /admin/item/{id}/edit
+    controller: App\Controller\ItemController::edit
+
+app_item_delete:
+    path: /admin/item/{id}/delete
+    controller: App\Controller\ItemController::delete
+
+app_player_list:
+    path: /admin/player
+    controller: App\Controller\PlayerController::index
+
+app_player_new:
+    path: /admin/player/new
+    controller: App\Controller\PlayerController::new
+
+app_player_edit:
+    path: /admin/player/{id}/edit
+    controller: App\Controller\PlayerController::edit
+
+app_player_delete:
+    path: /admin/player/{id}/delete
+    controller: App\Controller\PlayerController::delete
+
+    app_inventory_list:
+    path: /admin/inventory
+    controller: App\Controller\InventoryController::index
+
+app_inventory_add:
+    path: /admin/inventory/add
+    controller: App\Controller\InventoryController::add
+
+app_inventory_remove:
+    path: /admin/inventory/{playerId}/{itemId}/remove
+    controller: App\Controller\InventoryController::remove
